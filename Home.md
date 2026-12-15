@@ -1,17 +1,51 @@
 # Руководство по MyWork
 
-**Для мастерских, работающих в версии [0.1.9](https://github.com/Scryptor/MyWork2/releases/tag/v0.1.9).** Номер установленной версии смотрите в разделе **Настройки → О программе**.
+**Для версии [0.1.9](https://github.com/Scryptor/MyWork2/releases/tag/v0.1.9) · Проверено 15 декабря 2026 года.** Узнать свой номер можно в **Настройки → О программе**.
+
+[Скачать MyWork](https://github.com/Scryptor/MyWork2/releases/latest) · [Что изменилось](https://github.com/Scryptor/MyWork2/wiki/Что-изменилось) · [Частые вопросы](https://github.com/Scryptor/MyWork2/wiki/Частые-вопросы) · [Если что-то не работает](https://github.com/Scryptor/MyWork2/wiki/Помощь)
 
 ## С чего начать
 
-- **Открываете мастерскую?** [Скачайте MyWork](https://github.com/Scryptor/MyWork2/releases/latest). Для одного компьютера достаточно обычного установщика. Выберите **Начать с пустой базы**, укажите название сервиса и первую точку.
-- **У коллег уже есть заказы?** [Подключите второе рабочее место](https://github.com/Scryptor/MyWork2/blob/v0.1.9/README.md#несколько-рабочих-мест) к общей мастерской.
-- **Переходите со старой программы?** Сначала закройте её на всех компьютерах. [Как перенести данные из MyWork 2](https://github.com/Scryptor/MyWork2/blob/v0.1.9/README.md#переход-с-mywork-2-и-резервные-копии).
+| Ваша задача | Откройте |
+| --- | --- |
+| Запускаю программу впервые | [Выбрать установщик и создать мастерскую](https://github.com/Scryptor/MyWork2/wiki/Установка-и-первый-запуск) |
+| Раньше работал в MyWork 2 | [Перенести заказы, клиентов, фото и склад](https://github.com/Scryptor/MyWork2/wiki/Перенос-из-MyWork-2) |
+| В мастерской уже есть общая база | [Подключить второй компьютер](https://github.com/Scryptor/MyWork2/wiki/Второй-компьютер) или [телефон](https://github.com/Scryptor/MyWork2/wiki/Телефон) |
+| Хочу научиться на одном примере | **[Первый заказ — от приёма до выдачи](https://github.com/Scryptor/MyWork2/wiki/Первый-заказ)** |
+| Принимаю смену | [Памятка для стойки приёма](https://github.com/Scryptor/MyWork2/wiki/Памятка-для-смены) |
 
-## В течение дня
+![Окно MyWork. Слева разделы и напоминания, сверху поиск и кнопка «Принять», в центре заказы выбранной группы.](https://raw.githubusercontent.com/wiki/Scryptor/MyWork2/images/orders.jpg)
 
-[Принять устройство и оформить выдачу](https://github.com/Scryptor/MyWork2/blob/v0.1.9/README.md#заказы-и-клиенты) · [Зафиксировать повреждения](https://github.com/Scryptor/MyWork2/blob/v0.1.9/docs/checklists.md) · [Проверить гарантию](https://github.com/Scryptor/MyWork2/blob/v0.1.9/docs/device-history.md) · [Найти запчасть](https://github.com/Scryptor/MyWork2/blob/v0.1.9/README.md#склад) · [Сверить оплату](https://github.com/Scryptor/MyWork2/blob/v0.1.9/README.md#отчёты)
+**Найти заказ** — нажмите **Ctrl+F**, на Mac **⌘F**. **Принять устройство** — нажмите **N** вне поля ввода. **Увидеть подсказки** — нажмите **?**.
 
-## Подключение и обслуживание
+## Частые ситуации
 
-[Телефон и фотографии](https://github.com/Scryptor/MyWork2/blob/v0.1.9/docs/mobile.md) · [Свой сервер](https://github.com/Scryptor/MyWork2/blob/v0.1.9/docs/server-vps.md) · [Обновление и резервная копия](https://github.com/Scryptor/MyWork2/blob/v0.1.9/docs/updates.md)
+- [Клиент принёс несколько устройств](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства#5-оформите-один-или-несколько-заказов) · [Аппарат уже ремонтировали](https://github.com/Scryptor/MyWork2/wiki/История-устройства) · [Вернулся по гарантии](https://github.com/Scryptor/MyWork2/wiki/Гарантия)
+- [Отметить скол на фотографии](https://github.com/Scryptor/MyWork2/wiki/Осмотр-устройства#фото-дефектов) · [Снять телефоном для открытого заказа](https://github.com/Scryptor/MyWork2/wiki/Телефон#только-фотографии)
+- [Клиент отказался от ремонта](https://github.com/Scryptor/MyWork2/wiki/Выдача-и-выкуп#без-ремонта) · [Заплатил только часть](https://github.com/Scryptor/MyWork2/wiki/Оплата-и-долги#если-получили-меньше) · [После оплаты пропала связь](https://github.com/Scryptor/MyWork2/wiki/Оплата-и-долги#ошибка-в-платеже)
+- [Исправить дату](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа#исправить-дату) · [Повторить печать](https://github.com/Scryptor/MyWork2/wiki/Акты-и-печать#повторная-печать-и-pdf) · [Переехать на другой компьютер](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии#переехать-на-другой-компьютер)
+
+## Все инструкции
+
+| Раздел | Что можно сделать |
+| --- | --- |
+| **Заказы** | [Принять устройство](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства) · [Найти, отфильтровать или изменить несколько](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов) · [Записать ремонт в карточке](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа) |
+| **Клиенты и устройства** | [Контакты, скидки и дубли](https://github.com/Scryptor/MyWork2/wiki/Клиенты) · [История аппарата](https://github.com/Scryptor/MyWork2/wiki/История-устройства) · [Гарантийный случай](https://github.com/Scryptor/MyWork2/wiki/Гарантия) |
+| **Осмотр и файлы** | [Чек-лист при приёме и выдаче](https://github.com/Scryptor/MyWork2/wiki/Осмотр-устройства) · [Шаблоны и разъёмы](https://github.com/Scryptor/MyWork2/wiki/Шаблоны-осмотра) · [Фото и папки заказов](https://github.com/Scryptor/MyWork2/wiki/Фото-и-файлы) |
+| **Расчёт** | [Цена, авансы, платежи и долги](https://github.com/Scryptor/MyWork2/wiki/Оплата-и-долги) · [Выдача, диагностика и выкуп](https://github.com/Scryptor/MyWork2/wiki/Выдача-и-выкуп) · [Отчёты и оплата мастерам](https://github.com/Scryptor/MyWork2/wiki/Отчёты) |
+| **Документы** | [Акты, наклейки и PDF](https://github.com/Scryptor/MyWork2/wiki/Акты-и-печать) · [Реквизиты и редактор шаблонов](https://github.com/Scryptor/MyWork2/wiki/Редактор-шаблонов) · [Статус для клиента по QR-коду](https://github.com/Scryptor/MyWork2/wiki/Статус-для-клиента) |
+| **Склад** | [Запчасти, остатки в филиалах и закупки](https://github.com/Scryptor/MyWork2/wiki/Склад) · [Шкафы, ячейки и место устройства](https://github.com/Scryptor/MyWork2/wiki/Карта-склада) · [Сканер](https://github.com/Scryptor/MyWork2/wiki/Телефон#сканер) |
+| **Команда** | [Сотрудники, пароли и права](https://github.com/Scryptor/MyWork2/wiki/Сотрудники-и-права) · [Поручения и объявления](https://github.com/Scryptor/MyWork2/wiki/Поручения) · [Кто принял и кто выдал](https://github.com/Scryptor/MyWork2/wiki/Отчёты#приём-и-выдача) |
+| **Настройка** | [Правила заказов, точки и внешний вид](https://github.com/Scryptor/MyWork2/wiki/Настройки) · [Горячие клавиши](https://github.com/Scryptor/MyWork2/wiki/Настройки#горячие-клавиши) · [Справочники и статусы](https://github.com/Scryptor/MyWork2/wiki/Справочники-и-статусы) |
+| **Общая база** | [Второй компьютер](https://github.com/Scryptor/MyWork2/wiki/Второй-компьютер) · [Телефон и браузер](https://github.com/Scryptor/MyWork2/wiki/Телефон) · [Свой сервер или VPS](https://github.com/Scryptor/MyWork2/wiki/Свой-сервер) |
+| **Данные и версии** | [Перенос из MyWork 2](https://github.com/Scryptor/MyWork2/wiki/Перенос-из-MyWork-2) · [Резервные копии и восстановление](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии) · [Обновление](https://github.com/Scryptor/MyWork2/wiki/Обновление) · [Что изменилось](https://github.com/Scryptor/MyWork2/wiki/Что-изменилось) |
+
+> **Перед переносом базы** сделайте [ручную копию с папками заказов](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии#сделать-копию-сейчас). Фотографии входят в обычную копию. Схемы, прошивки и другие файлы из папок заказов требуют отдельной галочки.
+
+## Что запланировано
+
+**Эти функции ещё не выпущены.** В [Планах](https://github.com/Scryptor/MyWork2/wiki/Планы) можно сравнить предложения с тем, что уже работает.
+
+[Работа мастерской и касса](https://github.com/Scryptor/MyWork2/wiki/Планы-мастерской) · [Связь с клиентами и мобильная работа](https://github.com/Scryptor/MyWork2/wiki/Планы-сервиса) · [Диагностика, инструменты и ИИ](https://github.com/Scryptor/MyWork2/wiki/Планы-диагностики)
+
+Снимки сделаны на вымышленных данных. На узком экране часть команд находится в **Ещё** или **Ещё действия**. Названия ваших точек, статусов, чек-листов и права сотрудников могут отличаться.

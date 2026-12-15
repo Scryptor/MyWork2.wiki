@@ -1,0 +1,35 @@
+**[Руководство MyWork](https://github.com/Scryptor/MyWork2/wiki)**
+
+[Первый запуск](https://github.com/Scryptor/MyWork2/wiki/Установка-и-первый-запуск) · [Перенос](https://github.com/Scryptor/MyWork2/wiki/Перенос-из-MyWork-2)\
+[Первый заказ](https://github.com/Scryptor/MyWork2/wiki/Первый-заказ) · [Памятка](https://github.com/Scryptor/MyWork2/wiki/Памятка-для-смены)\
+**[Частые вопросы](https://github.com/Scryptor/MyWork2/wiki/Частые-вопросы)** · [Помощь](https://github.com/Scryptor/MyWork2/wiki/Помощь)
+
+**Заказы**
+
+[Приём](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства) · [Поиск и список](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов)\
+[Карточка заказа](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа) · [Клиенты](https://github.com/Scryptor/MyWork2/wiki/Клиенты)\
+[История аппарата](https://github.com/Scryptor/MyWork2/wiki/История-устройства) · [Гарантия](https://github.com/Scryptor/MyWork2/wiki/Гарантия)\
+[Осмотр](https://github.com/Scryptor/MyWork2/wiki/Осмотр-устройства) · [Шаблоны осмотра](https://github.com/Scryptor/MyWork2/wiki/Шаблоны-осмотра)\
+[Фотографии и файлы](https://github.com/Scryptor/MyWork2/wiki/Фото-и-файлы)
+
+**Выдача и документы**
+
+[Оплата и долги](https://github.com/Scryptor/MyWork2/wiki/Оплата-и-долги) · [Выдача](https://github.com/Scryptor/MyWork2/wiki/Выдача-и-выкуп)\
+[Акты, PDF и наклейки](https://github.com/Scryptor/MyWork2/wiki/Акты-и-печать)\
+[Редактор шаблонов](https://github.com/Scryptor/MyWork2/wiki/Редактор-шаблонов)\
+[Статус для клиента](https://github.com/Scryptor/MyWork2/wiki/Статус-для-клиента)
+
+**Мастерская**
+
+[Склад](https://github.com/Scryptor/MyWork2/wiki/Склад) · [Карта и ячейки](https://github.com/Scryptor/MyWork2/wiki/Карта-склада)\
+[Поручения](https://github.com/Scryptor/MyWork2/wiki/Поручения) · [Отчёты](https://github.com/Scryptor/MyWork2/wiki/Отчёты)\
+[Настройки](https://github.com/Scryptor/MyWork2/wiki/Настройки) · [Справочники](https://github.com/Scryptor/MyWork2/wiki/Справочники-и-статусы)\
+[Сотрудники и права](https://github.com/Scryptor/MyWork2/wiki/Сотрудники-и-права)
+
+**Доступ и данные**
+
+[Второй компьютер](https://github.com/Scryptor/MyWork2/wiki/Второй-компьютер) · [Телефон](https://github.com/Scryptor/MyWork2/wiki/Телефон)\
+[Свой сервер](https://github.com/Scryptor/MyWork2/wiki/Свой-сервер) · [Копии](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии)\
+[Обновление](https://github.com/Scryptor/MyWork2/wiki/Обновление) · [Версии](https://github.com/Scryptor/MyWork2/wiki/Что-изменилось)
+
+**[Планы · ещё не выпущено](https://github.com/Scryptor/MyWork2/wiki/Планы)**
