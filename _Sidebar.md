@@ -23,6 +23,7 @@
 
 [Склад](https://github.com/Scryptor/MyWork2/wiki/Склад) · [Карта и ячейки](https://github.com/Scryptor/MyWork2/wiki/Карта-склада)\
 [Поручения](https://github.com/Scryptor/MyWork2/wiki/Поручения) · [Отчёты](https://github.com/Scryptor/MyWork2/wiki/Отчёты)\
+[Оплата мастеру](https://github.com/Scryptor/MyWork2/wiki/Оплата-мастеру)\
 [Настройки](https://github.com/Scryptor/MyWork2/wiki/Настройки) · [Справочники](https://github.com/Scryptor/MyWork2/wiki/Справочники-и-статусы)\
 [Сотрудники и права](https://github.com/Scryptor/MyWork2/wiki/Сотрудники-и-права)
 

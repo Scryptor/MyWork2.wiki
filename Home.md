@@ -1,6 +1,6 @@
 # Руководство по MyWork
 
-**Для версии [0.1.9](https://github.com/Scryptor/MyWork2/releases/tag/v0.1.9) · Проверено 15 декабря 2026 года.** Узнать свой номер можно в **Настройки → О программе**.
+**Для версии [0.1.10](https://github.com/Scryptor/MyWork2/releases/tag/v0.1.10) · Проверено 16 декабря 2026 года.** Узнать свой номер можно в **Настройки → О программе**.
 
 [Скачать MyWork](https://github.com/Scryptor/MyWork2/releases/latest) · [Что изменилось](https://github.com/Scryptor/MyWork2/wiki/Что-изменилось) · [Частые вопросы](https://github.com/Scryptor/MyWork2/wiki/Частые-вопросы) · [Если что-то не работает](https://github.com/Scryptor/MyWork2/wiki/Помощь)
 
@@ -20,6 +20,7 @@
 
 ## Частые ситуации
 
+- [Изменить процент мастера](https://github.com/Scryptor/MyWork2/wiki/Оплата-мастеру) · [Проверить начисление за период](https://github.com/Scryptor/MyWork2/wiki/Оплата-мастеру#проверить-сумму-по-заказам)
 - [Клиент принёс несколько устройств](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства#5-оформите-один-или-несколько-заказов) · [Аппарат уже ремонтировали](https://github.com/Scryptor/MyWork2/wiki/История-устройства) · [Вернулся по гарантии](https://github.com/Scryptor/MyWork2/wiki/Гарантия)
 - [Отметить скол на фотографии](https://github.com/Scryptor/MyWork2/wiki/Осмотр-устройства#фото-дефектов) · [Снять телефоном для открытого заказа](https://github.com/Scryptor/MyWork2/wiki/Телефон#только-фотографии)
 - [Клиент отказался от ремонта](https://github.com/Scryptor/MyWork2/wiki/Выдача-и-выкуп#без-ремонта) · [Заплатил только часть](https://github.com/Scryptor/MyWork2/wiki/Оплата-и-долги#если-получили-меньше) · [После оплаты пропала связь](https://github.com/Scryptor/MyWork2/wiki/Оплата-и-долги#ошибка-в-платеже)
@@ -32,7 +33,7 @@
 | **Заказы** | [Принять устройство](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства) · [Найти, отфильтровать или изменить несколько](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов) · [Записать ремонт в карточке](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа) |
 | **Клиенты и устройства** | [Контакты, скидки и дубли](https://github.com/Scryptor/MyWork2/wiki/Клиенты) · [История аппарата](https://github.com/Scryptor/MyWork2/wiki/История-устройства) · [Гарантийный случай](https://github.com/Scryptor/MyWork2/wiki/Гарантия) |
 | **Осмотр и файлы** | [Чек-лист при приёме и выдаче](https://github.com/Scryptor/MyWork2/wiki/Осмотр-устройства) · [Шаблоны и разъёмы](https://github.com/Scryptor/MyWork2/wiki/Шаблоны-осмотра) · [Фото и папки заказов](https://github.com/Scryptor/MyWork2/wiki/Фото-и-файлы) |
-| **Расчёт** | [Цена, авансы, платежи и долги](https://github.com/Scryptor/MyWork2/wiki/Оплата-и-долги) · [Выдача, диагностика и выкуп](https://github.com/Scryptor/MyWork2/wiki/Выдача-и-выкуп) · [Отчёты и оплата мастерам](https://github.com/Scryptor/MyWork2/wiki/Отчёты) |
+| **Расчёт** | [Цена, авансы, платежи и долги](https://github.com/Scryptor/MyWork2/wiki/Оплата-и-долги) · [Выдача, диагностика и выкуп](https://github.com/Scryptor/MyWork2/wiki/Выдача-и-выкуп) · [Отчёты](https://github.com/Scryptor/MyWork2/wiki/Отчёты) · [Оплата мастеру](https://github.com/Scryptor/MyWork2/wiki/Оплата-мастеру) |
 | **Документы** | [Акты, наклейки и PDF](https://github.com/Scryptor/MyWork2/wiki/Акты-и-печать) · [Реквизиты и редактор шаблонов](https://github.com/Scryptor/MyWork2/wiki/Редактор-шаблонов) · [Статус для клиента по QR-коду](https://github.com/Scryptor/MyWork2/wiki/Статус-для-клиента) |
 | **Склад** | [Запчасти, остатки в филиалах и закупки](https://github.com/Scryptor/MyWork2/wiki/Склад) · [Шкафы, ячейки и место устройства](https://github.com/Scryptor/MyWork2/wiki/Карта-склада) · [Сканер](https://github.com/Scryptor/MyWork2/wiki/Телефон#сканер) |
 | **Команда** | [Сотрудники, пароли и права](https://github.com/Scryptor/MyWork2/wiki/Сотрудники-и-права) · [Поручения и объявления](https://github.com/Scryptor/MyWork2/wiki/Поручения) · [Кто принял и кто выдал](https://github.com/Scryptor/MyWork2/wiki/Отчёты#приём-и-выдача) |
