@@ -1,6 +1,6 @@
 # Руководство по MyWork
 
-**Для версии [0.2.1](https://github.com/Scryptor/MyWork2/releases/tag/v0.2.1) · Проверено 16 декабря 2026 года.** Узнать свой номер можно в **Настройки → О программе**.
+**Для версии [0.2.2](https://github.com/Scryptor/MyWork2/releases/tag/v0.2.2) · Проверено 17 декабря 2026 года.** Узнать свой номер можно в **Настройки → О программе**.
 
 [Скачать MyWork](https://github.com/Scryptor/MyWork2/releases/latest) · [Что изменилось](https://github.com/Scryptor/MyWork2/wiki/Что-изменилось) · [Частые вопросы](https://github.com/Scryptor/MyWork2/wiki/Частые-вопросы) · [Если что-то не работает](https://github.com/Scryptor/MyWork2/wiki/Помощь)
 
@@ -14,11 +14,13 @@
 | Хочу научиться на одном примере | **[Первый заказ — от приёма до выдачи](https://github.com/Scryptor/MyWork2/wiki/Первый-заказ)** |
 | Принимаю смену | [Памятка для стойки приёма](https://github.com/Scryptor/MyWork2/wiki/Памятка-для-смены) |
 
-![Окно MyWork. Слева разделы и напоминания, сверху поиск и кнопка «Принять», в центре заказы выбранной группы.](https://raw.githubusercontent.com/wiki/Scryptor/MyWork2/images/orders.jpg)
+![Слева видны разделы и напоминания. У нижнего края панели рядом с «Настройками» находится булавка.](https://raw.githubusercontent.com/Scryptor/MyWork2/v0.2.2/docs/releases/0.2.2/sidebar.png)
 
 **Найти заказ** — нажмите **Ctrl+F**, на Mac **⌘F**. **Принять устройство** — нажмите **N** вне поля ввода. **Увидеть подсказки** — нажмите **?**.
 
 ## Частые ситуации
+
+- [Оформить заказ без печати или с одним актом](https://github.com/Scryptor/MyWork2/wiki/Акты-и-печать#акт-приёма) · [Записать графический ключ](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства#пароль-и-графический-ключ) · [Свернуть меню до значков](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов#боковая-панель) · [Найти затянувшуюся диагностику](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов#срок-диагностики)
 
 - [Найти ремонт по номеру партнёра](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов#номер-заказа-партнёра) · [Клиент заказал деталь сам](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа#запчасть-клиента) · [Одна запчасть подходит к разным моделям](https://github.com/Scryptor/MyWork2/wiki/Склад#совместимость)
 - [Изменить процент мастера](https://github.com/Scryptor/MyWork2/wiki/Оплата-мастеру) · [Проверить начисление за период](https://github.com/Scryptor/MyWork2/wiki/Оплата-мастеру#проверить-сумму-по-заказам)

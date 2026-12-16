@@ -7,6 +7,7 @@
 **Заказы**
 
 [Приём](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства) · [Поиск и список](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов)\
+[Графический ключ](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства#пароль-и-графический-ключ) · [Боковая панель](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов#боковая-панель)\
 [Номер партнёра](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов#номер-заказа-партнёра) · [Деталь клиента](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа#запчасть-клиента)\
 [Карточка заказа](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа) · [Клиенты](https://github.com/Scryptor/MyWork2/wiki/Клиенты)\
 [История аппарата](https://github.com/Scryptor/MyWork2/wiki/История-устройства) · [Гарантия](https://github.com/Scryptor/MyWork2/wiki/Гарантия)\
@@ -16,6 +17,7 @@
 **Выдача и документы**
 
 [Оплата и долги](https://github.com/Scryptor/MyWork2/wiki/Оплата-и-долги) · [Выдача](https://github.com/Scryptor/MyWork2/wiki/Выдача-и-выкуп)\
+[Печать при приёме](https://github.com/Scryptor/MyWork2/wiki/Акты-и-печать#акт-приёма)\
 [Акты, PDF и наклейки](https://github.com/Scryptor/MyWork2/wiki/Акты-и-печать)\
 [Редактор шаблонов](https://github.com/Scryptor/MyWork2/wiki/Редактор-шаблонов)\
 [Статус для клиента](https://github.com/Scryptor/MyWork2/wiki/Статус-для-клиента)
