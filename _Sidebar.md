@@ -7,6 +7,7 @@
 **Заказы**
 
 [Приём](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства) · [Поиск и список](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов)\
+[Номер партнёра](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов#номер-заказа-партнёра) · [Деталь клиента](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа#запчасть-клиента)\
 [Карточка заказа](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа) · [Клиенты](https://github.com/Scryptor/MyWork2/wiki/Клиенты)\
 [История аппарата](https://github.com/Scryptor/MyWork2/wiki/История-устройства) · [Гарантия](https://github.com/Scryptor/MyWork2/wiki/Гарантия)\
 [Осмотр](https://github.com/Scryptor/MyWork2/wiki/Осмотр-устройства) · [Шаблоны осмотра](https://github.com/Scryptor/MyWork2/wiki/Шаблоны-осмотра)\
@@ -21,7 +22,7 @@
 
 **Мастерская**
 
-[Склад](https://github.com/Scryptor/MyWork2/wiki/Склад) · [Карта и ячейки](https://github.com/Scryptor/MyWork2/wiki/Карта-склада)\
+[Склад](https://github.com/Scryptor/MyWork2/wiki/Склад) · [Совместимость](https://github.com/Scryptor/MyWork2/wiki/Склад#совместимость) · [Карта](https://github.com/Scryptor/MyWork2/wiki/Карта-склада)\
 [Поручения](https://github.com/Scryptor/MyWork2/wiki/Поручения) · [Отчёты](https://github.com/Scryptor/MyWork2/wiki/Отчёты)\
 [Оплата мастеру](https://github.com/Scryptor/MyWork2/wiki/Оплата-мастеру)\
 [Настройки](https://github.com/Scryptor/MyWork2/wiki/Настройки) · [Справочники](https://github.com/Scryptor/MyWork2/wiki/Справочники-и-статусы)\

@@ -1,6 +1,6 @@
 # Руководство по MyWork
 
-**Для версии [0.1.10](https://github.com/Scryptor/MyWork2/releases/tag/v0.1.10) · Проверено 16 декабря 2026 года.** Узнать свой номер можно в **Настройки → О программе**.
+**Для версии [0.2.1](https://github.com/Scryptor/MyWork2/releases/tag/v0.2.1) · Проверено 16 декабря 2026 года.** Узнать свой номер можно в **Настройки → О программе**.
 
 [Скачать MyWork](https://github.com/Scryptor/MyWork2/releases/latest) · [Что изменилось](https://github.com/Scryptor/MyWork2/wiki/Что-изменилось) · [Частые вопросы](https://github.com/Scryptor/MyWork2/wiki/Частые-вопросы) · [Если что-то не работает](https://github.com/Scryptor/MyWork2/wiki/Помощь)
 
@@ -20,6 +20,7 @@
 
 ## Частые ситуации
 
+- [Найти ремонт по номеру партнёра](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов#номер-заказа-партнёра) · [Клиент заказал деталь сам](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа#запчасть-клиента) · [Одна запчасть подходит к разным моделям](https://github.com/Scryptor/MyWork2/wiki/Склад#совместимость)
 - [Изменить процент мастера](https://github.com/Scryptor/MyWork2/wiki/Оплата-мастеру) · [Проверить начисление за период](https://github.com/Scryptor/MyWork2/wiki/Оплата-мастеру#проверить-сумму-по-заказам)
 - [Клиент принёс несколько устройств](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства#5-оформите-один-или-несколько-заказов) · [Аппарат уже ремонтировали](https://github.com/Scryptor/MyWork2/wiki/История-устройства) · [Вернулся по гарантии](https://github.com/Scryptor/MyWork2/wiki/Гарантия)
 - [Отметить скол на фотографии](https://github.com/Scryptor/MyWork2/wiki/Осмотр-устройства#фото-дефектов) · [Снять телефоном для открытого заказа](https://github.com/Scryptor/MyWork2/wiki/Телефон#только-фотографии)

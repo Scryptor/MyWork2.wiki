@@ -48,6 +48,6 @@
 
 При следующем запуске программа попробует закончить установку вложений, если база уже записана. Проверьте **Прошлые импорты** и отчёт. При ошибке сохраните промежуточную папку и [журнал](https://github.com/Scryptor/MyWork2/wiki/Помощь#журнал-для-поддержки). Для возврата к прежней мастерской проверьте копию **Перед импортом** в разделе [Резервные копии](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии).
 
-Для отдельного сервера PostgreSQL администратор использует [перенос из папки или ZIP](https://github.com/Scryptor/MyWork2/blob/v0.1.10/docs/server-import.md). Если данные уже в новой локальной MyWork, выберите [переход на свой сервер](https://github.com/Scryptor/MyWork2/wiki/Свой-сервер).
+Для отдельного сервера PostgreSQL администратор использует [перенос из папки или ZIP](https://github.com/Scryptor/MyWork2/blob/v0.2.1/docs/server-import.md). Если данные уже в новой локальной MyWork, выберите [переход на свой сервер](https://github.com/Scryptor/MyWork2/wiki/Свой-сервер).
 
 [Забыли пароль после переноса](https://github.com/Scryptor/MyWork2/wiki/Помощь#не-получается-войти) · [Начать работу](https://github.com/Scryptor/MyWork2/wiki/Первый-заказ)
