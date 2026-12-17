@@ -8,6 +8,7 @@
 
 [Приём](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства) · [Поиск и список](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов)\
 [Графический ключ](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства#пароль-и-графический-ключ) · [Боковая панель](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов#боковая-панель)\
+[Колонки и расходы](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов#user-content-колонки-и-расходы)\
 [Номер партнёра](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов#номер-заказа-партнёра) · [Деталь клиента](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа#запчасть-клиента)\
 [Карточка заказа](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа) · [Клиенты](https://github.com/Scryptor/MyWork2/wiki/Клиенты)\
 [История аппарата](https://github.com/Scryptor/MyWork2/wiki/История-устройства) · [Гарантия](https://github.com/Scryptor/MyWork2/wiki/Гарантия)\
@@ -34,6 +35,7 @@
 
 [Второй компьютер](https://github.com/Scryptor/MyWork2/wiki/Второй-компьютер) · [Телефон](https://github.com/Scryptor/MyWork2/wiki/Телефон)\
 [Свой сервер](https://github.com/Scryptor/MyWork2/wiki/Свой-сервер) · [Копии](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии)\
+[Проверка HTTPS](https://github.com/Scryptor/MyWork2/wiki/Свой-сервер#user-content-если-коллега-не-может-войти) · [Журнал](https://github.com/Scryptor/MyWork2/wiki/Помощь#user-content-журнал-для-поддержки)\
 [Обновление](https://github.com/Scryptor/MyWork2/wiki/Обновление) · [Версии](https://github.com/Scryptor/MyWork2/wiki/Что-изменилось)
 
 **[Планы · ещё не выпущено](https://github.com/Scryptor/MyWork2/wiki/Планы)**
