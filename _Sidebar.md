@@ -27,6 +27,7 @@
 
 **Мастерская**
 
+[Количество по точкам](https://github.com/Scryptor/MyWork2/wiki/Склад#user-content-приход-и-пересчёт) · [Прайсы](https://github.com/Scryptor/MyWork2/wiki/Склад#user-content-импорт-наименований) · [Возвраты](https://github.com/Scryptor/MyWork2/wiki/Склад#user-content-возврат-поставщику)\
 [Склад](https://github.com/Scryptor/MyWork2/wiki/Склад) · [Совместимость](https://github.com/Scryptor/MyWork2/wiki/Склад#совместимость) · [Карта](https://github.com/Scryptor/MyWork2/wiki/Карта-склада)\
 **[Касса](https://github.com/Scryptor/MyWork2/wiki/Касса)** · [Сверка смены](https://github.com/Scryptor/MyWork2/wiki/Касса#user-content-как-сверить-смену)\
 [Поручения](https://github.com/Scryptor/MyWork2/wiki/Поручения) · [Отчёты](https://github.com/Scryptor/MyWork2/wiki/Отчёты)\

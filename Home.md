@@ -1,6 +1,6 @@
 # Руководство по MyWork
 
-**Для версии [0.2.5](https://github.com/Scryptor/MyWork2/releases/tag/v0.2.5) · Проверено 19 декабря 2026 года.** Узнать свой номер можно в **Настройки → О программе**.
+**Для версии [0.2.6](https://github.com/Scryptor/MyWork2/releases/tag/v0.2.6) · Проверено 19 декабря 2026 года.** Узнать свой номер можно в **Настройки → О программе**.
 
 [Скачать MyWork](https://github.com/Scryptor/MyWork2/releases/latest) · [Что изменилось](https://github.com/Scryptor/MyWork2/wiki/Что-изменилось) · [Частые вопросы](https://github.com/Scryptor/MyWork2/wiki/Частые-вопросы) · [Если что-то не работает](https://github.com/Scryptor/MyWork2/wiki/Помощь)
 
@@ -14,13 +14,16 @@
 | Хочу научиться на одном примере | **[Первый заказ — от приёма до выдачи](https://github.com/Scryptor/MyWork2/wiki/Первый-заказ)** |
 | Оформляю смартфон | [Проверить модель по IMEI](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства#user-content-модель-по-imei) · [Отправить несколько фото с iPhone](https://github.com/Scryptor/MyWork2/wiki/Телефон#user-content-только-фотографии) |
 | Возвращаю мастерскую с VPS | [Проверить доступ владельца](https://github.com/Scryptor/MyWork2/wiki/Свой-сервер#user-content-доступ-владельца) · [Прочитать журнал](https://github.com/Scryptor/MyWork2/wiki/Помощь#user-content-журнал-для-поддержки) |
+| Пересчитываю детали | [Указать точный остаток и порог точки](https://github.com/Scryptor/MyWork2/wiki/Склад#user-content-приход-и-пересчёт) · [Перенести детали в филиал](https://github.com/Scryptor/MyWork2/wiki/Склад#user-content-переместить-между-точками) |
+| Получил прайс поставщика | [Загрузить список и проверить цены](https://github.com/Scryptor/MyWork2/wiki/Склад#user-content-импорт-наименований) · [Создать копию карточки](https://github.com/Scryptor/MyWork2/wiki/Склад#user-content-копии-и-серии) |
+| Вернул брак поставщику | [Записать ответ или подождать](https://github.com/Scryptor/MyWork2/wiki/Склад#user-content-возврат-поставщику) · [Проверить потери](https://github.com/Scryptor/MyWork2/wiki/Отчёты#user-content-склад) |
 | Сверяю деньги за день, неделю или месяц | [Открыть кассу точки или всей сети](https://github.com/Scryptor/MyWork2/wiki/Касса) · [сверить начальные остатки](https://github.com/Scryptor/MyWork2/wiki/Касса#user-content-как-начать) |
 | Сверяю расходы по заказам | [Показать расходы и запчасти рядом](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов#user-content-колонки-и-расходы) |
 | Устанавливаю MyWork на сервер с сайтами | [Проверить порты и выбрать доступ](https://github.com/Scryptor/MyWork2/wiki/Свой-сервер#user-content-установить-через-программу) |
 | У коллеги нет связи с сервером | [Проверить HTTPS](https://github.com/Scryptor/MyWork2/wiki/Свой-сервер#user-content-если-коллега-не-может-войти) или [сохранить журнал ошибки](https://github.com/Scryptor/MyWork2/wiki/Помощь#user-content-журнал-для-поддержки) |
 | Принимаю смену | [Памятка для стойки приёма](https://github.com/Scryptor/MyWork2/wiki/Памятка-для-смены) |
 
-![MyWork предлагает заполнить бренд и модель смартфона при приёме.](https://raw.githubusercontent.com/Scryptor/MyWork2/v0.2.5/docs/screenshots/imei-intake.png)
+![Складской отчёт точки с закупкой, списанием, возмещением и незавершённым возвратом](https://raw.githubusercontent.com/Scryptor/MyWork2/v0.2.6/docs/releases/0.2.6/report.png)
 
 **Найти заказ** — нажмите **Ctrl+F**, на Mac **⌘F**. **Принять устройство** — нажмите **N** вне поля ввода. **Увидеть подсказки** — нажмите **?**.
 
