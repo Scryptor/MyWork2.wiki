@@ -1,8 +1,10 @@
 # Руководство по MyWork
 
-**Для версии [0.2.6](https://github.com/Scryptor/MyWork2/releases/tag/v0.2.6) · Проверено 19 декабря 2026 года.** Узнать свой номер можно в **Настройки → О программе**.
+**Для версии [0.2.7](https://github.com/Scryptor/MyWork2/releases/tag/v0.2.7) · Проверено 21 декабря 2026 года.** Узнать свой номер можно в **Настройки → О программе**.
 
 [Скачать MyWork](https://github.com/Scryptor/MyWork2/releases/latest) · [Что изменилось](https://github.com/Scryptor/MyWork2/wiki/Что-изменилось) · [Частые вопросы](https://github.com/Scryptor/MyWork2/wiki/Частые-вопросы) · [Если что-то не работает](https://github.com/Scryptor/MyWork2/wiki/Помощь)
+
+**Переход на 0.2.7.** [Проверьте резервную копию](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии#user-content-если-не-хватает-файлов). Обновите компьютер с базой или сервер и следом все рабочие места. До окончания обновления отложите раскладку деталей по ячейкам и изменение прав. [Что сверить после перехода](https://github.com/Scryptor/MyWork2/wiki/Обновление#user-content-переход-на-027).
 
 ## С чего начать
 
@@ -23,7 +25,9 @@
 | У коллеги нет связи с сервером | [Проверить HTTPS](https://github.com/Scryptor/MyWork2/wiki/Свой-сервер#user-content-если-коллега-не-может-войти) или [сохранить журнал ошибки](https://github.com/Scryptor/MyWork2/wiki/Помощь#user-content-журнал-для-поддержки) |
 | Принимаю смену | [Памятка для стойки приёма](https://github.com/Scryptor/MyWork2/wiki/Памятка-для-смены) |
 
-![Складской отчёт точки с закупкой, списанием, возмещением и незавершённым возвратом](https://raw.githubusercontent.com/Scryptor/MyWork2/v0.2.6/docs/releases/0.2.6/report.png)
+**Как проверить расчёт.** При цене 3 000 ₽ и скидке 500 ₽ ремонт стоит 2 500 ₽. Если клиент уже внёс 500 ₽, остаётся получить 2 000 ₽. [Из чего складывается сумма](https://github.com/Scryptor/MyWork2/wiki/Оплата-и-долги#user-content-из-чего-получается-сумма).
+
+![Расчёт в карточке заказа с учётом скидки и предоплаты](https://raw.githubusercontent.com/Scryptor/MyWork2/v0.2.7/docs/releases/0.2.7/total.png)
 
 **Найти заказ** — нажмите **Ctrl+F**, на Mac **⌘F**. **Принять устройство** — нажмите **N** вне поля ввода. **Увидеть подсказки** — нажмите **?**.
 
@@ -38,6 +42,8 @@
 - [Клиент отказался от ремонта](https://github.com/Scryptor/MyWork2/wiki/Выдача-и-выкуп#без-ремонта) · [Заплатил только часть](https://github.com/Scryptor/MyWork2/wiki/Оплата-и-долги#если-получили-меньше) · [После оплаты пропала связь](https://github.com/Scryptor/MyWork2/wiki/Оплата-и-долги#ошибка-в-платеже)
 - [Вернуть часть оплаты](https://github.com/Scryptor/MyWork2/wiki/Касса#user-content-ошибка-или-возврат-клиенту) · [Сверить наличные в конце смены](https://github.com/Scryptor/MyWork2/wiki/Касса#user-content-как-сверить-смену) · [Сравнить остатки по точкам](https://github.com/Scryptor/MyWork2/wiki/Касса#user-content-как-сверить-все-точки)
 - [Исправить дату](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа#исправить-дату) · [Повторить печать](https://github.com/Scryptor/MyWork2/wiki/Акты-и-печать#повторная-печать-и-pdf) · [Переехать на другой компьютер](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии#переехать-на-другой-компьютер)
+
+- [Повторить запрос отчёта](https://github.com/Scryptor/MyWork2/wiki/Отчёты#user-content-если-связь-прервалась) · [Открыть свой вид с телефона](https://github.com/Scryptor/MyWork2/wiki/Телефон#user-content-заказы-на-маленьком-экране) · [Продолжить настройку VPS](https://github.com/Scryptor/MyWork2/wiki/Свой-сервер#user-content-если-установка-прервалась)
 
 ## Все инструкции
 

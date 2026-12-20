@@ -1,5 +1,7 @@
 **[Руководство MyWork](https://github.com/Scryptor/MyWork2/wiki)**
 
+[Переход на 0.2.7](https://github.com/Scryptor/MyWork2/wiki/Обновление#user-content-переход-на-027) · [Как проверить копию](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии#user-content-если-не-хватает-файлов)
+
 [Первый запуск](https://github.com/Scryptor/MyWork2/wiki/Установка-и-первый-запуск) · [Перенос](https://github.com/Scryptor/MyWork2/wiki/Перенос-из-MyWork-2)\
 [Первый заказ](https://github.com/Scryptor/MyWork2/wiki/Первый-заказ) · [Памятка](https://github.com/Scryptor/MyWork2/wiki/Памятка-для-смены)\
 **[Частые вопросы](https://github.com/Scryptor/MyWork2/wiki/Частые-вопросы)** · [Помощь](https://github.com/Scryptor/MyWork2/wiki/Помощь)
