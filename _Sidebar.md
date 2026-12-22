@@ -1,12 +1,14 @@
 **[Руководство MyWork](https://github.com/Scryptor/MyWork2/wiki)**
 
-[Переход на 0.2.7](https://github.com/Scryptor/MyWork2/wiki/Обновление#user-content-переход-на-027) · [Как проверить копию](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии#user-content-если-не-хватает-файлов)
+[Переход на 0.2.8](https://github.com/Scryptor/MyWork2/wiki/Обновление#user-content-переход-на-028) · [Как проверить копию](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии#user-content-если-не-хватает-файлов)
 
 [Первый запуск](https://github.com/Scryptor/MyWork2/wiki/Установка-и-первый-запуск) · [Перенос](https://github.com/Scryptor/MyWork2/wiki/Перенос-из-MyWork-2)\
 [Первый заказ](https://github.com/Scryptor/MyWork2/wiki/Первый-заказ) · [Памятка](https://github.com/Scryptor/MyWork2/wiki/Памятка-для-смены)\
 **[Частые вопросы](https://github.com/Scryptor/MyWork2/wiki/Частые-вопросы)** · [Помощь](https://github.com/Scryptor/MyWork2/wiki/Помощь)
 
 [Фото по QR](https://github.com/Scryptor/MyWork2/wiki/Телефон#user-content-только-фотографии) · [Доступ к VPS](https://github.com/Scryptor/MyWork2/wiki/Свой-сервер#user-content-доступ-владельца) · [Журнал](https://github.com/Scryptor/MyWork2/wiki/Помощь#user-content-журнал-для-поддержки)
+
+[Итог за период](https://github.com/Scryptor/MyWork2/wiki/Отчёты#user-content-итог-за-период) · [Код страны](https://github.com/Scryptor/MyWork2/wiki/Клиенты#user-content-код-страны) · [Оплата первой партии](https://github.com/Scryptor/MyWork2/wiki/Склад#user-content-оплата-первой-партии)
 
 **Заказы**
 
