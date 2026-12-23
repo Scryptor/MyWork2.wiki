@@ -1,6 +1,6 @@
 **[Руководство MyWork](https://github.com/Scryptor/MyWork2/wiki)**
 
-[Переход на 0.2.8](https://github.com/Scryptor/MyWork2/wiki/Обновление#user-content-переход-на-028) · [Как проверить копию](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии#user-content-если-не-хватает-файлов)
+[Переход на 3.0.0](https://github.com/Scryptor/MyWork2/wiki/Обновление#user-content-переход-на-300) · [Как проверить копию](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии#user-content-если-не-хватает-файлов)
 
 [Первый запуск](https://github.com/Scryptor/MyWork2/wiki/Установка-и-первый-запуск) · [Перенос](https://github.com/Scryptor/MyWork2/wiki/Перенос-из-MyWork-2)\
 [Первый заказ](https://github.com/Scryptor/MyWork2/wiki/Первый-заказ) · [Памятка](https://github.com/Scryptor/MyWork2/wiki/Памятка-для-смены)\
@@ -11,6 +11,8 @@
 [Итог за период](https://github.com/Scryptor/MyWork2/wiki/Отчёты#user-content-итог-за-период) · [Код страны](https://github.com/Scryptor/MyWork2/wiki/Клиенты#user-content-код-страны) · [Оплата первой партии](https://github.com/Scryptor/MyWork2/wiki/Склад#user-content-оплата-первой-партии)
 
 **Заказы**
+
+[Диагностика ПК](https://github.com/Scryptor/MyWork2/wiki/Диагностика-ПК) · [Частые работы](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа#user-content-частые-работы)
 
 [Приём](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства) · [IMEI](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства#user-content-модель-по-imei) · [Поиск и список](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов)\
 [Графический ключ](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства#пароль-и-графический-ключ) · [Боковая панель](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов#боковая-панель)\

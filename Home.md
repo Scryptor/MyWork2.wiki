@@ -1,12 +1,12 @@
 # Руководство по MyWork
 
-**Для версии [0.2.8](https://github.com/Scryptor/MyWork2/releases/tag/v0.2.8) · Проверено 22 декабря 2026 года.** Узнать свой номер можно в **Настройки → О программе**.
+**Для версии [3.0.0](https://github.com/Scryptor/MyWork2/releases/tag/v3.0.0) · Проверено 23 декабря 2026 года.** Узнать свой номер можно в **Настройки → О программе**.
 
 [Скачать MyWork](https://github.com/Scryptor/MyWork2/releases/latest) · [Что изменилось](https://github.com/Scryptor/MyWork2/wiki/Что-изменилось) · [Частые вопросы](https://github.com/Scryptor/MyWork2/wiki/Частые-вопросы) · [Если что-то не работает](https://github.com/Scryptor/MyWork2/wiki/Помощь)
 
-**Переход на 0.2.8.** [Проверьте резервную копию](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии#user-content-если-не-хватает-файлов). Обновите компьютер с базой или сервер и следом все рабочие места. После обновления выберите страну мастерской в **Настройки → Общие**. [Что сверить после перехода](https://github.com/Scryptor/MyWork2/wiki/Обновление#user-content-переход-на-028).
+**Переход на 3.0.0.** [Сделайте резервную копию](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии). Сначала обновите главный компьютер или сервер, затем все рабочие места. [Что проверить после обновления](https://github.com/Scryptor/MyWork2/wiki/Обновление#user-content-переход-на-300).
 
-**Новое в 0.2.8** · [Итог за период](https://github.com/Scryptor/MyWork2/wiki/Отчёты#user-content-итог-за-период) · [Код страны](https://github.com/Scryptor/MyWork2/wiki/Клиенты#user-content-код-страны) · [Оплата первой партии](https://github.com/Scryptor/MyWork2/wiki/Склад#user-content-оплата-первой-партии) · [Открытие Excel](https://github.com/Scryptor/MyWork2/wiki/Отчёты#user-content-открытие-excel) · [Журналы после сбоя](https://github.com/Scryptor/MyWork2/wiki/Помощь#user-content-журналы-после-сбоя)
+**Новое в 3.0.0** · [Текущие заказы](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов#user-content-разобрать-очередь) · [Карточка заказа](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа) · [Частые работы](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа#user-content-частые-работы) · [Диагностика ПК](https://github.com/Scryptor/MyWork2/wiki/Диагностика-ПК)
 
 ## С чего начать
 
@@ -16,6 +16,7 @@
 | Раньше работал в MyWork 2 | [Перенести заказы, клиентов, фото и склад](https://github.com/Scryptor/MyWork2/wiki/Перенос-из-MyWork-2) |
 | В мастерской уже есть общая база | [Подключить второй компьютер](https://github.com/Scryptor/MyWork2/wiki/Второй-компьютер) или [телефон](https://github.com/Scryptor/MyWork2/wiki/Телефон) |
 | Хочу научиться на одном примере | **[Первый заказ — от приёма до выдачи](https://github.com/Scryptor/MyWork2/wiki/Первый-заказ)** |
+| Сравниваю нагрев ноутбука до и после чистки | [Диагностика ПК](https://github.com/Scryptor/MyWork2/wiki/Диагностика-ПК) |
 | Оформляю смартфон | [Проверить модель по IMEI](https://github.com/Scryptor/MyWork2/wiki/Приём-устройства#user-content-модель-по-imei) · [Отправить несколько фото с iPhone](https://github.com/Scryptor/MyWork2/wiki/Телефон#user-content-только-фотографии) |
 | Возвращаю мастерскую с VPS | [Проверить доступ владельца](https://github.com/Scryptor/MyWork2/wiki/Свой-сервер#user-content-доступ-владельца) · [Прочитать журнал](https://github.com/Scryptor/MyWork2/wiki/Помощь#user-content-журнал-для-поддержки) |
 | Пересчитываю детали | [Указать точный остаток и порог точки](https://github.com/Scryptor/MyWork2/wiki/Склад#user-content-приход-и-пересчёт) · [Перенести детали в филиал](https://github.com/Scryptor/MyWork2/wiki/Склад#user-content-переместить-между-точками) |
