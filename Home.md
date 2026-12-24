@@ -1,12 +1,12 @@
 # Руководство по MyWork
 
-**Для версии [3.0.0](https://github.com/Scryptor/MyWork2/releases/tag/v3.0.0) · Проверено 23 декабря 2026 года.** Узнать свой номер можно в **Настройки → О программе**.
+**Для версии [3.0.1](https://github.com/Scryptor/MyWork2/releases/tag/v3.0.1) · Проверено 24 декабря 2026 года.** Узнать свой номер можно в **Настройки → О программе**.
 
 [Скачать MyWork](https://github.com/Scryptor/MyWork2/releases/latest) · [Что изменилось](https://github.com/Scryptor/MyWork2/wiki/Что-изменилось) · [Частые вопросы](https://github.com/Scryptor/MyWork2/wiki/Частые-вопросы) · [Если что-то не работает](https://github.com/Scryptor/MyWork2/wiki/Помощь)
 
-**Переход на 3.0.0.** [Сделайте резервную копию](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии). Сначала обновите главный компьютер или сервер, затем все рабочие места. [Что проверить после обновления](https://github.com/Scryptor/MyWork2/wiki/Обновление#user-content-переход-на-300).
+**Переход на 3.0.1.** [Сделайте резервную копию](https://github.com/Scryptor/MyWork2/wiki/Резервные-копии). Сначала обновите главный компьютер или сервер, затем все рабочие места. [Что проверить после обновления](https://github.com/Scryptor/MyWork2/wiki/Обновление#user-content-переход-на-301).
 
-**Новое в 3.0.0** · [Текущие заказы](https://github.com/Scryptor/MyWork2/wiki/Поиск-и-список-заказов#user-content-разобрать-очередь) · [Карточка заказа](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа) · [Частые работы](https://github.com/Scryptor/MyWork2/wiki/Карточка-заказа#user-content-частые-работы) · [Диагностика ПК](https://github.com/Scryptor/MyWork2/wiki/Диагностика-ПК)
+**Новое в 3.0.1** · [Подготовить флешку для диагностики](https://github.com/Scryptor/MyWork2/wiki/Диагностика-ПК) · [Разобрать входящие](https://github.com/Scryptor/MyWork2/wiki/Диагностика-ПК#user-content-входящие-всей-мастерской) · [Что изменилось](https://github.com/Scryptor/MyWork2/wiki/Что-изменилось)
 
 ## С чего начать
 
